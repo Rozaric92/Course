@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LumiKnow Physics eAssessment Practice</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #e5e5e5;
+      color: #222;
+    }
+
+    .assessment-wrapper {
+      max-width: 1150px;
+      margin: 30px auto;
+      background: #f4f4f4;
+      border-left: 18px solid #006b8f;
+      padding: 20px;
+    }
+
+    .top-bar {
+      background: white;
+      padding: 14px 20px;
+      border-bottom: 4px solid #666;
+      font-size: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: bold;
+      color: #005b8f;
+    }
+
+    .subject {
+      letter-spacing: 1px;
+      color: #333;
+    }
+
+    .question-header {
+      background: #f1f1f1;
+      border-top: 4px solid #777;
+      border-bottom: 4px solid #777;
+      padding: 14px 18px;
+      margin-top: 25px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .marks {
+      font-weight: normal;
+      color: #333;
+    }
+
+    .question-box {
+      background: white;
+      padding: 28px;
+      border-bottom: 4px solid #777;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid #ccc;
+      padding: 25px;
+    }
+
+    .question-image {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #ccc;
+    }
+
+    .command {
+      color: #005b9f;
+      font-weight: bold;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 150px;
+      padding: 12px;
+      font-size: 18px;
+      border: 1px solid #aaa;
+      resize: vertical;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .large-response {
+      min-height: 220px;
+    }
+
+    .button-row {
+      display: flex;
+      gap: 12px;
+      justify-content: flex-end;
+      margin-top: 30px;
+    }
+
+    button {
+      background: #005b8f;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      font-size: 17px;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+
+    button.secondary {
+      background: #777;
+    }
+
+    .comparison-section {
+      display: none;
+      background: #fff;
+      margin-top: 35px;
+      border: 3px solid #005b8f;
+      padding: 25px;
+    }
+
+    .comparison-section h2 {
+      margin-top: 0;
+      color: #005b8f;
+      font-size: 26px;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      border: 1px solid #aaa;
+      padding: 14px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    .comparison-table th {
+      background: #f1f1f1;
+      font-weight: bold;
+    }
+
+    .level-cell {
+      width: 90px;
+      font-weight: bold;
+      color: #005b8f;
+    }
+
+    .student-answer {
+      background: #fafafa;
+      min-width: 260px;
+      white-space: pre-wrap;
+    }
+
+    .expected-answer {
+      background: #eef7fb;
+      min-width: 320px;
+      white-space: pre-wrap;
+    }
+
+    .note {
+      background: #eef7fb;
+      border-left: 5px solid #005b8f;
+      padding: 12px 16px;
+      margin: 18px 0;
+      font-size: 18px;
+    }
+
+    @media (max-width: 850px) {
+      .two-column {
+        grid-template-columns: 1fr;
+      }
+
+      .question-box {
+        font-size: 19px;
+      }
+
+      .comparison-table {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="assessment-wrapper">
+
+    <div class="top-bar">
+      <div class="brand">LumiKnow</div>
+      <div class="subject">PHYSICS | eAssessment Practice</div>
+    </div>
+
+    <div class="question-header">
+      Toy Car Ramp Investigation <span class="marks">Criterion B Strand i: Research Question</span>
+    </div>
+
+    <div class="question-box">
+      <div class="two-column">
+        <div class="panel">
+          <p>
+            A student releases a toy car from the top of a ramp. The student
+            observes that when the ramp is raised higher using books, the car
+            seems to travel a different distance after reaching the bottom of
+            the ramp.
+          </p>
+
+          <p>
+            The student has access to a toy car, a ramp, books, a ruler, and tape.
+          </p>
+        </div>
+
+        <div class="panel">
+          <img
+            src="https://i.postimg.cc/cHv9SVXL/Chat-GPT-Image-May-28-2026-11-07-38-PM.png"
+            alt="Toy car rolling down a ramp supported by books"
+            class="question-image"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="question-header">
+      Level 1–2 Question
+    </div>
+
+    <div class="question-box">
+      <p>
+        <span class="command">State</span> one scientific question that could be
+        tested using this scenario.
+      </p>
+
+      <textarea
+        id="level12-answer"
+        class="large-response"
+        placeholder="Type your answer here..."
+      ></textarea>
+    </div>
+
+    <div class="question-header">
+      Level 3–4 Question
+    </div>
+
+    <div class="question-box">
+      <p>
+        <span class="command">Outline</span> a scientific question that could be
+        tested in this investigation.
+      </p>
+
+      <p>
+        Make sure your question shows what is being changed and what is being measured.
+      </p>
+
+      <textarea
+        id="level34-answer"
+        class="large-response"
+        placeholder="Type your answer here..."
+      ></textarea>
+    </div>
+
+    <div class="question-header">
+      Level 5–6 Question
+    </div>
+
+    <div class="question-box">
+      <p>
+        <span class="command">Describe</span> a clear and testable scientific
+        question for this investigation.
+      </p>
+
+      <p>
+        Your question should identify the factor being changed and the result
+        being measured.
+      </p>
+
+      <textarea
+        id="level56-answer"
+        class="large-response"
+        placeholder="Type your answer here..."
+      ></textarea>
+    </div>
+
+    <div class="question-header">
+      Level 7–8 Question
+    </div>
+
+    <div class="question-box">
+      <p>
+        <span class="command">Explain</span> a focused and testable scientific
+        question for this investigation.
+      </p>
+
+      <p>
+        Your response should make clear the relationship being investigated and
+        why it can be tested scientifically.
+      </p>
+
+      <textarea
+        id="level78-answer"
+        class="large-response"
+        placeholder="Type your answer here..."
+      ></textarea>
+    </div>
+
+    <div class="button-row">
+      <button class="secondary" type="button" onclick="clearAnswers()">Reset</button>
+      <button type="button" onclick="saveAnswers()">Save Answers</button>
+      <button type="button" onclick="submitAnswers()">Submit</button>
+    </div>
+
+    <div id="comparison-section" class="comparison-section">
+      <h2>Answer Comparison</h2>
+
+      <p>
+        Compare your response with the expected answer for each level of
+        <strong>Criterion B Strand i: Research Question</strong>.
+      </p>
+
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Student answer</th>
+            <th>Expected answer</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td class="level-cell">1–2</td>
+            <td id="student-level12" class="student-answer"></td>
+            <td class="expected-answer">
+Does the ramp height affect how far the toy car travels?
+            </td>
+          </tr>
+
+          <tr>
+            <td class="level-cell">3–4</td>
+            <td id="student-level34" class="student-answer"></td>
+            <td class="expected-answer">
+How does changing the height of the ramp affect the distance travelled by the toy car?
+            </td>
+          </tr>
+
+          <tr>
+            <td class="level-cell">5–6</td>
+            <td id="student-level56" class="student-answer"></td>
+            <td class="expected-answer">
+How does the height of the ramp, changed by adding or removing books, affect the distance travelled by the toy car after it leaves the ramp?
+            </td>
+          </tr>
+
+          <tr>
+            <td class="level-cell">7–8</td>
+            <td id="student-level78" class="student-answer"></td>
+            <td class="expected-answer">
+How does changing the height of the ramp affect the distance travelled by the toy car after leaving the ramp, and why is this a testable relationship between gravitational potential energy and motion?
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note">
+        Strong responses clearly identify the independent variable as ramp height
+        and the dependent variable as distance travelled by the toy car.
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function getAnswers() {
+      return {
+        level12: document.getElementById("level12-answer").value,
+        level34: document.getElementById("level34-answer").value,
+        level56: document.getElementById("level56-answer").value,
+        level78: document.getElementById("level78-answer").value
+      };
+    }
+
+    function saveAnswers() {
+      const answers = getAnswers();
+      localStorage.setItem("toyCarRampQuestionAnswers", JSON.stringify(answers));
+      alert("Answers saved on this device.");
+    }
+
+    function showComparison() {
+      const answers = getAnswers();
+
+      document.getElementById("student-level12").textContent =
+        answers.level12.trim() || "No answer entered.";
+
+      document.getElementById("student-level34").textContent =
+        answers.level34.trim() || "No answer entered.";
+
+      document.getElementById("student-level56").textContent =
+        answers.level56.trim() || "No answer entered.";
+
+      document.getElementById("student-level78").textContent =
+        answers.level78.trim() || "No answer entered.";
+
+      const comparisonSection = document.getElementById("comparison-section");
+      comparisonSection.style.display = "block";
+
+      comparisonSection.scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+
+    function submitAnswers() {
+      const answers = getAnswers();
+      localStorage.setItem("toyCarRampQuestionAnswers", JSON.stringify(answers));
+      showComparison();
+    }
+
+    function clearAnswers() {
+      document.getElementById("level12-answer").value = "";
+      document.getElementById("level34-answer").value = "";
+      document.getElementById("level56-answer").value = "";
+      document.getElementById("level78-answer").value = "";
+
+      localStorage.removeItem("toyCarRampQuestionAnswers");
+
+      document.getElementById("comparison-section").style.display = "none";
+    }
+
+    window.onload = function () {
+      const saved = localStorage.getItem("toyCarRampQuestionAnswers");
+
+      if (saved) {
+        const answers = JSON.parse(saved);
+
+        document.getElementById("level12-answer").value = answers.level12 || "";
+        document.getElementById("level34-answer").value = answers.level34 || "";
+        document.getElementById("level56-answer").value = answers.level56 || "";
+        document.getElementById("level78-answer").value = answers.level78 || "";
+      }
+    };
+  </script>
+</body>
+</html>
